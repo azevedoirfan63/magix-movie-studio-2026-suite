@@ -75,3 +75,4 @@ Proxies are generated at reduced resolution and stored in the project's cache fo
 Magix and Movie Studio are trademarks of MAGIX Software GmbH. Windows is a trademark of Microsoft Corporation. Version numbers here refer to releases of the 2026 product line and may appear differently in the in-app About dialog.
 
 <!-- m:d9155146bb -->
+
